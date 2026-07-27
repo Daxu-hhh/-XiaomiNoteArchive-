@@ -1,0 +1,15 @@
+# Windows系统文件
+Thumbs.db
+Desktop.ini
+*.log
+
+# IDE 文件
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+*.tmp
+*.temp

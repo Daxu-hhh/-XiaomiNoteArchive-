@@ -1,0 +1,127 @@
+/* 小米笔记导出助手 · Apple-grade theme
+ * Tokenized with placeholder tokens; theme.py substitutes them via
+ * string.Template (QSS has no var() support). Values come from colors.THEMES.
+ */
+
+QMainWindow { background: $canvas; color: $ink; }
+QStackedWidget { background: $canvas; }
+
+QWidget#appHeader { background: $surface; border: none; border-bottom: 1px solid $line; }
+QWidget#appFooter { background: $surface; border: none; border-top: 1px solid $line; }
+
+QLabel { color: $ink; }
+QLabel#brandTitle { font-size: 17px; font-weight: 700; }
+QLabel#pageTitle { font-size: 28px; font-weight: 700; }
+QLabel#heroTitle { font-size: 30px; font-weight: 700; }
+QLabel#muted { color: $muted; }
+
+QFrame#card {
+  background: $surface;
+  border: 1px solid $line;
+  border-radius: $radius_lg;
+}
+
+/* ---- Buttons ---- */
+QPushButton {
+  min-height: 38px;
+  padding: 0 18px;
+  border: 1px solid $line;
+  border-radius: $radius_md;
+  background: $surface;
+  color: $ink;
+  font-size: 14px;
+  font-weight: 500;
+}
+QPushButton:hover { background: $elevated; border-color: $muted; }
+QPushButton:pressed { background: $canvas; }
+QPushButton:disabled { color: $muted; background: $canvas; border-color: $line; }
+QPushButton:focus { border: 1px solid $accent; }
+
+QPushButton#primaryButton, QPushButton#startExportButton {
+  color: #ffffff;
+  background: $accent;
+  border: 1px solid $accent;
+  font-weight: 600;
+}
+QPushButton#primaryButton:hover, QPushButton#startExportButton:hover { background: $accent_press; border-color: $accent_press; }
+QPushButton#primaryButton:pressed, QPushButton#startExportButton:pressed { background: $accent_press; }
+
+QPushButton#resumeButton {
+  color: $accent_ink;
+  background: $accent_soft;
+  border: 1px solid transparent;
+  font-weight: 600;
+}
+QPushButton#resumeButton:hover { background: $accent_soft; border-color: $accent; }
+
+QPushButton#themeToggle {
+  min-height: 32px;
+  min-width: 60px;
+  padding: 0 14px;
+  border: 1px solid $line;
+  border-radius: $radius_pill;
+  background: $surface;
+  color: $ink;
+  font-size: 13px;
+  font-weight: 500;
+}
+QPushButton#themeToggle:hover { background: $elevated; }
+
+/* ---- Inputs ---- */
+QLineEdit {
+  min-height: 40px;
+  padding: 0 12px;
+  border: 1px solid $line;
+  border-radius: $radius_md;
+  background: $surface;
+  color: $ink;
+  font-size: 14px;
+  selection-background-color: $accent;
+}
+QLineEdit:focus { border: 1px solid $accent; }
+QLineEdit::placeholder { color: $muted; }
+
+/* ---- Checkboxes (Fusion style honors ::indicator) ---- */
+QCheckBox { spacing: 10px; min-height: 34px; color: $ink; font-size: 14px; }
+QCheckBox::indicator { width: 19px; height: 19px; border-radius: 6px; border: 1.5px solid $line; background: $surface; }
+QCheckBox::indicator:checked { background: $accent; border-color: $accent; }
+QCheckBox::indicator:checked:hover { background: $accent_press; border-color: $accent_press; }
+QCheckBox::indicator:disabled { background: $canvas; border-color: $line; }
+
+/* ---- Progress ---- */
+QProgressBar {
+  min-height: 10px;
+  border: none;
+  border-radius: $radius_pill;
+  background: $line;
+  text-align: center;
+}
+QProgressBar::chunk { background: $accent; border-radius: $radius_pill; }
+
+/* ---- Table ---- */
+QTableWidget {
+  background: $surface;
+  border: none;
+  gridline-color: $line;
+  alternate-background-color: $canvas;
+  color: $ink;
+  font-size: 13px;
+}
+QHeaderView::section {
+  background: $surface;
+  border: none;
+  border-bottom: 1px solid $line;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: $muted;
+}
+QTableWidget::item { padding: 9px 12px; }
+QTableWidget::item:selected { background: $accent_soft; color: $accent_ink; }
+
+/* ---- Scroll area ---- */
+QScrollArea {
+  border: 1px solid $line;
+  border-radius: $radius_md;
+  background: $surface;
+}
+QScrollArea QWidget { background: transparent; }

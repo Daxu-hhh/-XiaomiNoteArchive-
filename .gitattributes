@@ -1,0 +1,2 @@
+_internal/runtime/playwright/chromium/chrome-win64/chrome.dll filter=lfs diff=lfs merge=lfs -text
+_internal/playwright/driver/node.exe filter=lfs diff=lfs merge=lfs -text
